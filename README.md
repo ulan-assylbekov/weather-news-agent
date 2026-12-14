@@ -57,4 +57,4 @@ This implementation uses public Google News RSS feeds so news requests work with
 
 ## Screencast
 
-The public demo URL will be placed in `video_link.txt` after recording and hosting the screencast.
+Public screencast: [Weather & News Agent — Streamlit + MCP](https://youtu.be/PbVc_g9jXGg). The URL is also included in `video_link.txt`.
