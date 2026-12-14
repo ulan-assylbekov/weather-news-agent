@@ -46,7 +46,7 @@ Streamlit chat → custom orchestrator → MCP stdio client
 
 ## News source note
 
-This implementation uses public Google News RSS feeds so news requests work without an API key. The assignment names TheNews API, GNews, and NewsAPI; their free access models may still require a token/key, so this project favors the explicit no-key success criterion. Google News RSS does not guarantee full article text; the app links to the publisher's article and displays whatever summary the feed provides.
+This implementation uses public Google News RSS feeds so news requests work without an API key. The assignment names TheNews API, GNews, and NewsAPI. Their official documentation requires authentication or an API key for requests, so this project prioritizes the rubric's no-key criterion and uses Google News RSS instead. This is a documented deviation from the named-provider list. Google News RSS does not guarantee full article text; the app links to the publisher's article and displays whatever summary the feed provides.
 
 ## Data attribution and limitations
 
