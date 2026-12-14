@@ -1,0 +1,10 @@
+{
+  "weather": {
+    "script": "mcp_servers/weather_server.py",
+    "transport": "stdio"
+  },
+  "news": {
+    "script": "mcp_servers/news_server.py",
+    "transport": "stdio"
+  }
+}
